@@ -2,13 +2,13 @@
 
 A multi-page website built as a group project.
 
-**Live Website:** 
+**Live Website:**  https://masindi12.github.io/group-website-project/
 
 ---
 
 ## What is this website?
 
-A website for [Write your business name here - e.g. IT Services / Salon / Restaurant].
+A website for  IT Services/solutions
 
 Pages:
 - Home - `index.html`
@@ -25,7 +25,10 @@ Pages:
 
 ## Group Members
 - **Me**
-- 
+- Mr Nengovhela
+- Ms Swaratlhe
+- Mr Madube
+- Ms Nedzamba
 
 *This was a group project. Credit to all members above.*
 
