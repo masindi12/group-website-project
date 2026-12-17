@@ -1,0 +1,383 @@
+h1 {
+  font-family: 'Aptos-Bold', Arial, sans-serif;
+  color: rgb(26, 12, 32);
+  text-align: center;
+  font-size: 50px;
+}
+h2 {
+  font-family: 'Arial';
+  color: rgb(13, 4, 26);
+  text-align: center;
+  font-size: 30px;
+}
+
+h3 {
+  font-family: 'Aptos-Bold', Arial, sans-serif;
+  color: rgb(59, 9, 129);
+  text-align: center;
+  font-size: 50px;
+}
+p-1 {
+  font-family: 'Aptos-Regular', Arial, sans-serif;
+  color: rgb(0, 0, 0);
+  text-align: left;
+  font-size: 20px;
+  line-height: 1.6; /* Improve readability */
+}
+body {
+    background-image: url('assets\424f19ea-0f1f-47fc-85d1-1c1f4e06a771.jpeg');
+    background-size: cover;
+    background-position: center;
+}
+
+  p-2 {
+    font-family: 'Calibri-light';
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-size: 25px;
+    margin: 0 auto; /* Center the paragraph */
+    max-width: 500px; /* Limit the width */
+    line-height: 1.6; /* Improve readability */
+  }
+
+
+button {
+  background-color: blueviolet;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block; 
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+nav .button-list button {
+  background-color: rgb(219, 187, 187); /* Green buttons */
+  color: lightblue;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+nav .button-list button:hover {
+  background-color: rgb(36, 2, 46); /* Darker green on hover */
+  color: white;
+}
+nav .button-list button.active {
+  background-color: #24022e !important;
+  color: #fff !important;
+  font-weight: bold;
+  border: 2px solid #4e2a6e;
+}
+nav .button-list button.active-1 {
+background-color: #24022e !important;
+  color: #fff !important;
+  font-weight: bold;
+  border: 2px solid #4e2a6e;
+}
+nav .button-list button.active-2 {
+background-color: #24022e !important;
+  color: #fff !important;
+  font-weight: bold;
+  border: 2px solid #4e2a6e;
+}
+nav .button-list button.active-3 {
+background-color: #24022e !important;
+  color: #fff !important;
+  font-weight: bold;
+  border: 2px solid #4e2a6e;
+}
+nav .button-list button.active:hover,
+nav .button-list button.active a:hover {
+  background-color: rgb(36, 2, 46) !important;
+  color: #fff !important;
+}
+
+nav .buttnav .button-list button.active {
+  background-color: rgb(36, 2, 46); /* Darker green for active button */
+  color: rgb(165, 52, 199);
+}
+
+.offer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Responsive grid */
+  gap: 20px; /* Space between boxes */
+  margin: 20px auto;
+  padding: 10px;
+}
+
+.offer-box {
+  background-color: lightblue;
+  border: 2px solid rgb(36, 2, 46);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add subtle shadow */
+}
+/* ...existing code... */
+.slideshow-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto 30px auto;
+  max-width: 500px;
+}
+.slide-arrow {
+  background: #24022e;
+  color: #fff;
+  border: none;
+  font-size: 2rem;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.slide-arrow:hover {
+  background: #4e2a6e;
+}
+#team-slides {
+  width: 350px;
+  min-height: 350px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#team-slides .offer-box {
+  width: 100%;
+  display: none;
+  margin: 0;
+}
+#team-slides .offer-box img {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+  margin: 0 auto 10px auto;
+  display: block;
+}
+/* ...existing code... */
+
+.img-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* Space between images */
+  justify-content: center; /* Center images horizontally */
+  align-items: center;     /* Center images vertically */
+  margin: 20px auto;
+  padding: 10px;
+}
+img {
+  width: 200px; /* Set a fixed width for images */
+  height: auto; /* Maintain aspect ratio */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add subtle shadow */
+}
+
+.img-box {
+  background-color: lightblue;
+  border: 2px solid rgb(36, 2, 46);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: auto;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add subtle shadow */
+}
+
+.offer-box h2 {
+  font-family: 'Aptos-Bold', Arial, sans-serif;
+  font-size: 24px;
+  color: rgb(13, 4, 26);
+  margin-bottom: 10px;
+}
+
+
+
+.offer-box h3 {
+  font-family: 'Aptos-Bold', Arial, sans-serif;
+  font-size: 22px;
+  color: rgb(13, 4, 26);
+  margin-bottom: 10px;
+}
+
+.offer-box p {
+  font-family: 'Aptos-Regular', Arial, sans-serif;
+  font-size: 16px;
+  color: rgb(36, 2, 46);
+  margin: 0;
+}
+.h2-container-2 {
+   border: 2px solid rgb(36, 2, 46); /* Add a border around the container */
+    padding: 10px; /* Add some padding inside the box */
+    border-radius: 10px; /* Round the corners of the box */
+    background-color: rgba(6, 2, 7, 0.1); /* Add a light background color */
+    text-align: center; /* Center the text */
+    margin: 20px auto; /* Center the box and add spacing */
+    width: fit-content; /* Adjust the width to fit the content */
+  }
+  .h2-container-1 {
+    border: 2px solid rgb(36, 2, 46); /* Add a border around the container */
+    padding: 10px; /* Add some padding inside the box */
+    border-radius: 10px; /* Round the corners of the box */
+    background-color: rgba(6, 2, 7, 0.1); /* Add a light background color */
+    text-align: center; /* Center the text */
+    margin: 20px auto; /* Center the box and add spacing */
+    width: fit-content; /* Adjust the width to fit the content */
+  }
+
+#logo {
+  border-radius: 10px;
+  width: 150px;
+  height: 150px;
+  float: middle;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 auto; /* Center the logo */
+}
+
+#logo img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+
+header {
+  background-image: url('assets/424f19ea-0f1f-47fc-85d1-1c1f4e06a771.jpeg'); /* Replace with your image path */
+  background-size: cover;
+  background-position: center;
+  color: white; /* Ensures text is readable on dark backgrounds */
+  padding: 20px;
+}
+nav {
+  background-color: blueviolet;
+  padding: 30px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column; /* Stack navigation items vertically */
+  text-align: center;
+  align-items: center; /* Center items vertically */
+}
+#Office {
+  display: flex;
+  justify-content: center; /* Center items horizontally */
+  align-items: center; /* Center items vertically */
+  margin-bottom: 10px; /* Space between items */
+  padding: 10px;
+  border-radius: 10px;
+  float: right;
+  width: 500px;
+  height: 460px;
+}
+ol {
+  list-style-type: none; /* Remove default list styling */
+  padding: 0; /* Remove default padding */
+  margin: 0; /* Remove default margin */
+  text-align: left; /* Align list items to the left */
+  font-family: 'Aptos-Regular', Arial, sans-serif; /* Use the same font as the rest of the page */
+  font-size: 20px; /* Set a consistent font size */
+  color: black; /* Set a consistent text color */
+  line-height: 1.6; /* Improve readability with line height */
+}
+.container-10 {
+  justify-content: center; /* Center items horizontally */
+  align-items: center; /* Center items vertically */
+  margin-bottom: 10px; /* Space between items */
+  padding: 10px;
+  border-radius: 10px;
+  float: center;
+  width: 500px;
+  height: 460px;
+}
+footer {
+  background-color: blueviolet;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  bottom: 0; /* Align to the bottom */
+  width: 100%; /* Full width */
+}
+.details-form {
+  background: #f7f9fa;
+  border: 2px solid #24022e;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: 30px auto 20px auto;
+  padding: 30px 24px 20px 24px;
+  box-shadow: 0 4px 16px rgba(36,2,46,0.08);
+}
+
+.details-form h2 {
+  text-align: center;
+  color: #24022e;
+  margin-bottom: 18px;
+}
+
+.details-form label {
+  font-family: 'Aptos-Bold', Arial, sans-serif;
+  color: #24022e;
+  font-size: 16px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.details-form input[type="text"],
+.details-form input[type="email"],
+.details-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1.5px solid #bdbdbd;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: 'Aptos-Regular', Arial, sans-serif;
+  background: #fff;
+  box-sizing: border-box;
+  transition: border 0.2s;
+}
+
+.details-form input[type="text"]:focus,
+.details-form input[type="email"]:focus,
+.details-form textarea:focus {
+  border: 1.5px solid #24022e;
+  outline: none;
+}
+
+.details-form input[type="submit"] {
+  background: #24022e;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 0;
+  width: 100%;
+  font-size: 17px;
+  font-family: 'Aptos-Bold', Arial, sans-serif;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: background 0.2s;
+}
+
+.details-form input[type="submit"]:hover {
+  background: #4e2a6e;
+}
+
+.details-form p {
+  text-align: center;
+  color: #333;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.details-form button-a {
+  display: none; /* Hide the invalid button-a element */
+
+}
+
+
+
+

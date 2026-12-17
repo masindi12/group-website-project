@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>IT7 SOLUTIONS COMPANY</title>
+  <link rel="stylesheet" href="IT7.css">
+
+
+<p align="center"><img src="assets/84b94996-ccc5-48a7-bb34-f3802771d6d3.jpeg" width="600" height="350"></p>
+
+<header>
+<center>
+<font color="blue"><h1>Contact</h1><font color="blue"></font>
+</center>
+</header>
+<nav>
+    <div class="button-list">
+      	<button><a href="IT7_INDEX.html">Go Back Home</a></button>	
+    </div> 
+  </nav>
+  <!-- Main Content Section --> 
+   <body>
+    <style>
+    img {
+    background-image: url('assets/84b94996-ccc5-48a7-bb34-f3802771d6d3.jpeg');
+    }
+    </style>
+  <section>
+    <div class="h2-container-2">
+    <h3>Help center</h3>
+    <p-1> 
+       Enter your information below to get help with your IT7 Solutions account. If you have any questions or would like to learn more about our services, please don't hesitate to contact us. Our team is here to help you find the right solutions for your business.
+    </p-1>
+    </div>
+    </section>
+<h2>..............................................................................................</h2>
+   <!-- ...existing code... -->
+<section>
+ <!--adding a datails form-->
+
+    <h1>Fill in the information below</h1> 
+    <p>Fill in the information below to donate to Melborn Foundation. Your donation will help us to provide more services to the community and to help more people in need. Thank you for your support!</p>
+    <!--adding a details form-->
+   <!-- ...existing code... -->
+<div class="details-form">
+  <h2>Details Form</h2>
+  <form id="detailsForm" action="/submit-dettails" method="POST">
+    <label for="name">Name:</label><br>
+    <input type="text" id="name" name="name" required placeholder="enter your name"><br><br>
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required placeholder="enter your email"><br><br>
+    <input type="amount" id="amount" name="amount" required placeholder="enter the amount"><br><br>
+    <label for="address">Address:</label><br>
+    <label for="phone">Phone:</label><br>
+    <input type="tel" id="phone" name="phone" required placeholder="enter your phone number"><br><br>
+    <textarea id="message" name="message" rows="4" cols="50" placeholder="write text below"></textarea><br><br>
+    <input type="submit" value="submit">
+    <p id="success-message" style="display:none; color:green; text-align:center; margin-top:10px;">
+      Thank you! Your information has been submitted successfully.
+    </p>
+    <p>we'll get back to you shortly</p>
+  </form>
+</div>
+<script>
+  // Show success message on form submit
+  document.getElementById('detailsForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    document.getElementById('success-message').style.display = 'block';
+    this.reset();
+  });
+</script>
+<!-- Footer Section -->
+<footer>
+  <div class="logo-container">
+    <figure>
+      <a href="IT7_INDEX.html">
+        <img src="assets\424f19ea-0f1f-47fc-85d1-1c1f4e06a771.jpeg" id="logo" alt="IT7.logo">
+      </a>
+    </figure>
+    <div class="h2-container-1">
+      <h2><bold>Innovating the present, Empowering the Future</bold></h2>
+    </div>
+    </div>
+  <p>&copy; 2025 IT7 Solutions|<a href="IT7_INDEX.html">Home</a>|<a href="About.html">About</a>|<a href="Contact_us.html">Contact</a>|<a href="Book_online.html">Book online</a>|<a href="Our_services.html">Our services</a>|<a href="Service_request_form.html">Service Request</a></p>
+</footer>
+</html>
+</html>
+
